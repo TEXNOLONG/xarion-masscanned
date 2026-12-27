@@ -1,6 +1,10 @@
 # XARION / masscanned
 
-A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+> Let's be scanned. A low-interaction honeypot focused on network scanners and bots. It integrates very well with IVRE to build a self-hosted alternative to Gr...
+
+**Rust** &nbsp;·&nbsp; **GPL-3.0** &nbsp;·&nbsp; XARION project collection
+
+This repository keeps the existing license and copyright notices. Project-specific changes in this copy will be documented as they are verified.
 
 ---
 
